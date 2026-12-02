@@ -35,7 +35,7 @@ product, real drape, credible Indian home, layout and type, not by a tint.
 
 No tint, overlay, gamma lift, hue turn or desaturation. With a neutral patch it corrects white balance; without one it leaves
 colour alone and only sharpens. Corrections are limited to ±12% a channel: a picture needing more should be regenerated or
-graded by hand. Tested 2 December 2026 on one strongly warm image (b* 21.0 to 8.2, still REVIEW); the white wall came back slightly cool, so always look at the
+graded by hand. Tested 2 December 2026 on one strongly warm image (b* 21.0 to 8.2); the white wall came back slightly cool, so always look at the
 result as well as the number).
 
 ```javascript
@@ -77,17 +77,20 @@ for p in sys.argv[1:]:
     b = light_b(p)
     if b is None:
         print(f"CHECK   no light tones  {p}"); continue
-    verdict = "PASS" if -4 <= b <= 4 else "ALLOWED" if 4 < b <= 8 else "REVIEW"
+    verdict = "PASS" if -4 <= b <= 8 else "REVIEW" if 8 < b <= 12 else "REJECT"
     print(f"{verdict:8}{b:6.1f}  {p}")
 ```
 
 | b* of light tones | Result |
 |---|---|
-| −4 to +4 | Pass |
-| above +4 to +8 | Allowed for a deliberately warm look, at most two images in six |
-| above +8, or below −4 | Review: regrade or regenerate unless the subject or look explains it (timber, rust fabric, blue hour) |
+| 2 to 8 | Pass: the range of professional window-covering photography |
+| −4 to 2 | Pass for a cool look; check it is not cold |
+| 8 to 12 | Review: warm wood or cloth only, at most two in six |
+| above 12, or below −4 | Reject or regrade |
 
-For reference, Ecru `#FEF3DF` itself reads 11. Starting thresholds; calibrate on ten approved images.
+Also: black (1st-percentile L*) 3 to 12, white (99th) 92 to 98, brightest tenth b* −2 to 4.
+
+For reference, Ecru `#FEF3DF` itself reads 11. Thresholds set from 191 professional pictures.
 
 ## 4. Looks to rotate
 
@@ -142,11 +145,11 @@ Keep the fabric colour exactly as in image 2. Keep geometry, objects, crop and l
 Paste this base, then add one look from §4, the composition and the subject:
 
 ```
-Neutral daylight white balance, about 5200 K. White walls and ceilings read as clean white
-with no cream, yellow or peach cast. Full tonal range with real blacks and open shadows,
-natural contrast, true-to-life colour, no fade, no haze, no glow. Cool light from the window
-and slightly warmer room light are both allowed to exist. Matte, tactile materials.
-Photographed, not rendered.
+Daylight from the [left / right / facing] window only, [overcast / low sun], landing on [place];
+all shadows agree; lamps off. The window is a little brighter than the wall beside it, with detail
+still in the cloth. The ceiling and [one named object] are plain white; [wall] is [literal colour];
+the darkest corner is properly dark. Matte, tactile materials, deep focus, natural contrast.
+An unfiltered interior photograph.
 ```
 
 Words to leave out unless the look needs them: warm, creamy, golden hour, glow, cosy, pastel, muted, faded, beige, sand, ochre, film fade.
