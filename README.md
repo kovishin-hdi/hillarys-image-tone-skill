@@ -17,7 +17,7 @@ The core file is **`Hillarys-Image-Tone-Guide.md`** — a standalone markdown sp
 Hillarys has images. Not all are brand-ready.
 
 - Many images come from phones, WhatsApp groups, installers, consultants, or customer homes.
-- The content may be useful, but the tone is often too cold, harsh, dark, saturated, or inconsistent.
+- The content may be useful, but the light is often off-colour, harsh, dark or inconsistent.
 - Rejecting these images reduces content volume and creates unnecessary dependency on professional shoots.
 
 **This skill solves that.** It upgrades what already exists — applying Hillarys visual identity quickly and consistently, converting average usable images into stronger organic assets, and increasing the usable content bank without increasing shoot cost.
@@ -26,15 +26,12 @@ Hillarys has images. Not all are brand-ready.
 
 ## What the tone looks like
 
-Warm. Soft. Premium. Homely.
+Neutral. Clear. Tactile. Varied. *(Version 2, 2 December 2026. The warm version is archived.)*
 
-The skill moves images toward the Hillarys look:
-- Creamy, golden highlights
-- Lifted shadows (never true black — warm charcoal)
-- Muted, understated colour (warm tones preserved, cool tones quietened)
-- Faded blacks for a soft, film-like matte finish
-- Peachy, healthy skin tones
-- A natural "lived-in luxury" feel
+- True whites and real blacks, natural contrast
+- Honest fabric colour, matched to the swatch
+- No cream tint, fade, split tone or Ecru wash
+- Eight looks to rotate, so a set never looks like one picture repeated
 
 ---
 
@@ -56,12 +53,11 @@ hillarys-image-tone-skill/
 
 | Section | What it gives you |
 |---------|-------------------|
-| **Brand Tone Overview** | Mood, visual principles, and the "why" behind every adjustment |
-| **Colour Profile Parameters** | Detailed specs: warmth, saturation, contrast, shadow lift, skin tones, black point |
-| **Sharp.js Parameters** | Copy-paste Node.js functions for programmatic colour grading |
-| **AI Prompt Templates** | Full and short prompts for ChatGPT, Claude, Gemini, or any image-editing AI |
-| **Lightroom / Manual Editing** | Exact slider values, tone curves, HSL channels, and split toning settings |
-| **Batch Processing Notes** | Per-category adjustments and source lighting compensation tables |
+| **Tone and parameters** | What neutral means, control by control |
+| **Scripts** | Sharp.js finish and the tint check |
+| **Looks and variety grid** | Eight looks, and the rule for mixing them |
+| **Prompts** | Correct, remove a warm tint, generate |
+| **Lightroom, image types, checklist** | Hand-editing values and sign-off |
 
 ---
 
@@ -71,7 +67,7 @@ hillarys-image-tone-skill/
 1. Download **`Hillarys-Image-Tone-Guide.md`** from this repo
 2. Upload it as context/instructions alongside your raw image
 3. Ask the AI to edit the image following the guide
-4. The AI Prompt Templates section has ready-to-use prompts
+4. Section 6 has ready-to-use prompts
 
 ### With Claude Code (as a skill)
 The `.claude/skills/hillarys-image-tone.md` file is automatically loaded when Claude Code works in this repo — no upload needed.
@@ -80,7 +76,7 @@ The `.claude/skills/hillarys-image-tone.md` file is automatically loaded when Cl
 Copy the functions from Section 3 of the guide. Run them against any image directory for automated batch processing.
 
 ### With Lightroom / manual editing
-Section 5 has every slider value, tone curve point, and HSL adjustment you need to replicate the look by hand.
+Section 7 has the slider values.
 
 ---
 
@@ -88,18 +84,18 @@ Section 5 has every slider value, tone curve point, and HSL adjustment you need 
 
 1. **Collect** — Bring in raw images from installs, customer homes, consultants, site visits, BTS captures, or WhatsApp drops.
 2. **Select** — Choose images with a usable moment, angle, product, room, or story. The source image must still have content value.
-3. **Apply Skill** — Run the Hillarys Image Tone instruction set to warm, soften, lift shadows, mute colours, and align the visual mood.
-4. **Review** — Check whether the edited image feels warm, natural, premium, soft, and usable — not fake, over-filtered, or campaign-heavy.
+3. **Apply Skill** — Run the Hillarys Image Tone instruction set to balance whites, restore real blacks and match fabric colour.
+4. **Review** — Check whether the edited image looks neutral, natural and true to the fabric, and is usable — not fake, over-filtered, or campaign-heavy.
 5. **Deploy** — Use the output for organic posts, Reel covers, Stories, project highlights, before-after content, or visual content banks.
 
 ---
 
 ## What it improves
 
-- **Visual consistency** across all organic content
+- **Consistent quality** across organic content, with varied looks
 - **Content volume** — more images become usable
 - **Speed** — seconds per image instead of hours
-- **Brand alignment** — every image carries the Hillarys tone
+- **Brand alignment** — every image shows the product truthfully
 - **Cost efficiency** — reduces dependency on professional shoots for everyday content
 
 ---
